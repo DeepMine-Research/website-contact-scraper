@@ -1,0 +1,63 @@
+{
+  "actor": "deepmine/website-contact-scraper",
+  "verifiedOnUtc": "2026-11-30",
+  "source": "public API",
+  "inputFields": [
+    "startUrls",
+    "maxPagesPerSite",
+    "includeSocials"
+  ],
+  "outputFields": {
+    "domain": {
+      "type": "string"
+    },
+    "emails": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "phones": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "contactPageUrl": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "linkedin": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "pagesRead": {
+      "type": "integer"
+    },
+    "websiteStatus": {
+      "type": "string"
+    }
+  },
+  "events": [
+    {
+      "key": "apify-default-dataset-item",
+      "name": "Website with contacts",
+      "description": "One website in your dataset with its emails, phones and social profiles. Charged once per website per run. A website that gave no contact, or couldn't be read, is free.",
+      "usdPerEvent": {
+        "FREE": "0.00059",
+        "BRONZE": "0.00049",
+        "SILVER": "0.00042",
+        "GOLD": "0.00035",
+        "PLATINUM": "0.00035",
+        "DIAMOND": "0.00035"
+      },
+      "oneTime": false
+    }
+  ],
+  "defaultBuild": "0.4.11",
+  "pricingEffectiveSince": "2026-11-30T17:22:42.522Z"
+}

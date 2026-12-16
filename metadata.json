@@ -2,15 +2,19 @@
   "repo": "website-contact-scraper",
   "actor": "deepmine/website-contact-scraper",
   "homepage": "https://apify.com/deepmine/website-contact-scraper",
-  "description": "Website Contact Scraper via Apify, with Python, Node.js, curl, MCP, and n8n examples.",
+  "description": "Website contact scraper on Apify: emails, phone numbers and social links from any website for lead generation. Python, Node.js, cURL, n8n and MCP examples.",
   "topics": [
-    "website-contact-scraper",
-    "contact-extraction",
-    "website-contacts",
-    "business-data",
+    "apify",
     "apify-actor",
-    "apify-api",
-    "mcp-server",
-    "n8n-workflow"
+    "website-contact-scraper",
+    "contact-scraper",
+    "email-scraper",
+    "email-extractor",
+    "website-contacts",
+    "contact-extraction",
+    "lead-generation",
+    "web-scraping",
+    "mcp",
+    "n8n"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "startUrls": [
+    "https://www.mozilla.org",
+    "https://www.patagonia.com",
+    "https://www.habitat.org"
+  ],
+  "maxPagesPerSite": 10,
+  "includeSocials": true
+}

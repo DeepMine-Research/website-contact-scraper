@@ -1,0 +1,7 @@
+{
+  "startUrls": [
+    "https://www.patagonia.com"
+  ],
+  "maxPagesPerSite": 3,
+  "includeSocials": false
+}

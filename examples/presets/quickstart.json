@@ -1,0 +1,7 @@
+{
+  "startUrls": [
+    "https://www.habitat.org"
+  ],
+  "maxPagesPerSite": 5,
+  "includeSocials": true
+}

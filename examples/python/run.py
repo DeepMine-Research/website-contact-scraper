@@ -13,9 +13,12 @@ def run_actor(payload, token):
 
     client = ApifyClient(token=token)
     run = client.actor("deepmine/website-contact-scraper").call(run_input=payload)
-    if run is None or run.status != "SUCCEEDED" or not run.default_dataset_id:
+    # apify-client 3 returns the run as an object, older versions as a dict
+    if run is not None and not isinstance(run, dict):
+        run = {"status": run.status, "defaultDatasetId": run.default_dataset_id}
+    if not run or run["status"] != "SUCCEEDED" or not run["defaultDatasetId"]:
         raise RuntimeError("Actor run did not succeed; check Apify Console.")
-    return list(client.dataset(run.default_dataset_id).iterate_items())
+    return list(client.dataset(run["defaultDatasetId"]).iterate_items())
 
 
 def main():

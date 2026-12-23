@@ -1,10 +1,31 @@
 # Website Contact Scraper
 
-Find public email addresses, phones, and social links published on websites. The examples call the hosted [Apify Actor](https://apify.com/deepmine/website-contact-scraper) and return its default dataset as JSON.
+## Switch from Contact Details Scraper in 10 seconds
+
+**From $0.35/1K websites, all-in, $0 start, no login. 3x cheaper per site than the most used contact details scraper on Apify.** Change one Actor ID, then fill in the fields below:
+
+```diff
+- run = client.actor("vdrmota/contact-info-scraper").call(run_input=run_input)
++ run = client.actor("deepmine/website-contact-scraper").call(run_input=run_input)
+```
 
 <!-- price-sync: actor=deepmine/website-contact-scraper -->
-> **All-in price, checked December 15, 2026:** [Website Contact Scraper](https://apify.com/deepmine/website-contact-scraper) costs $0.59 on Free and $0.35 on Business per 1,000 websites with contacts, sites that give no contact are free, with no start fee.
->
+| Price per 1,000 websites | This Actor | `vdrmota/contact-info-scraper` | Cheaper |
+| --- | ---: | ---: | ---: |
+| Free | **$0.59** | $2.00 | 3x |
+| Starter | **$0.49** | $2.00 | 4x |
+| Scale | **$0.42** | $1.50 | 3x |
+| Business | **$0.35** | $1.05 | 3x |
+| Start fee | **$0** | $0.001 per GB of memory | |
+
+USD per 1,000 websites, Apify Store list prices checked December 22, 2026. The other Actor charges per page, so its column assumes one page a site, the least it can cost. The headline is the smallest gap of the four plans, rounded down. Its add-ons are left out. You need an Apify account and token to run it.
+
+**Input mapping:** put the sites in `startUrls`, the page limit for each site in `maxPagesPerSite`, and turn social profiles on or off with `includeSocials`. You get one row per website. Sites that give no contact are free.
+
+**Ready to import:** the [n8n workflow](n8n/workflow.json) and [MCP config](mcp/config.json) in this repo. More n8n, Make and MCP files are in [our templates](https://github.com/Preternix/apify-n8n-templates) and on [preternix.com](https://preternix.com/templates/).
+
+Find public email addresses, phones, and social links published on websites. The examples call the hosted [Apify Actor](https://apify.com/deepmine/website-contact-scraper) and return its default dataset as JSON.
+
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
 ## Copy-paste quickstart
@@ -113,9 +134,9 @@ Selected dataset fields. Availability varies by record and input settings.
 
 ## Pricing
 
-Pricing checked on 2026-12-15 UTC. Prices are in USD per 1,000 events. Your Apify plan determines the tier. Check [current pricing](https://apify.com/deepmine/website-contact-scraper/pricing) before running at scale.
+USD per 1,000 events, checked December 22, 2026. Your Apify plan sets the price. Check [current pricing](https://apify.com/deepmine/website-contact-scraper/pricing) before running at scale.
 
-| Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
+| Event | Free | Starter | Scale | Business | Platinum | Diamond | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Website with contacts | $0.59 | $0.49 | $0.42 | $0.35 | $0.35 | $0.35 | One website in your dataset with its emails, phones and social profiles. Charged once per website per run. A website that gave no contact, or couldn't be read, is free. |
 
